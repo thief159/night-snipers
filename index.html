@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Новый год с Ночными Снайперами">
+  <title>Ночные Снайперы — Новый год</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/jpg" href="./assets/favik.jpg">
+</head>
+<body>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero__texture" aria-hidden="true"></div>
+      <div class="hero__grain" aria-hidden="true"></div>
+
+      <img class="hero__tree" src="assets/christmas-tree.webp" alt="" aria-hidden="true">
+      <img class="hero__matryoshka" src="assets/matr1.png" alt="" aria-hidden="true">
+      <img class="hero__snow hero__snow--left" src="assets/snowflakes.webp" alt="" aria-hidden="true">
+      <img class="hero__snow hero__snow--right" src="assets/snowflakes.webp" alt="" aria-hidden="true">
+
+      <header class="header">
+        <a class="brand" href="#home" aria-label="Ночные Снайперы — на главную">
+          <span class="brand__words"><span>#НОЧНЫЕ</span><span class="brand__second-line">СНАЙПЕРЫ</span></span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Открыть меню"
+                aria-expanded="false" aria-controls="mainNav">
+          <span></span><span></span><span></span>
+        </button>
+
+        <div class="menu-backdrop" id="menuBackdrop"></div>
+
+        <nav class="nav" id="mainNav" aria-label="Основная навигация">
+          <a href="#about">О группе</a>
+          <a href="#music">Музыка</a>
+          <a href="#concert">Концерты</a>
+          <a href="#tour">Тур</a>
+        </nav>
+      </header>
+
+      <div class="hero__content">
+        <div class="hero__photo-wrap" aria-hidden="true">
+          <img class="hero__photo" src="assets/Group 4.webp" alt="">
+        </div>
+
+        <div class="hero__headline">
+          <div class="headline-paper">
+            <h1>
+              <span class="headline-paper__black">НОВЫЙ ГОД</span>
+              <span class="headline-paper__red">С НОЧНЫМИ<br>СНАЙПЕРАМИ</span>
+            </h1>
+          </div>
+          <p class="hero__slogan">Начни год  <br> с живого звука!</p>
+        </div>
+
+        <aside class="lead-card" aria-labelledby="lead-title">
+          <h2 id="lead-title">УЗНАЙ ПЕРВЫМ<br>О КОНЦЕРТЕ В ОМСКЕ</h2>
+          <form class="lead-form" id="leadForm">
+            <label class="visually-hidden" for="userName">Ваше имя</label>
+            <input id="userName" name="name" type="text" placeholder="Ваше имя"
+                   autocomplete="name" required>
+
+            <label class="visually-hidden" for="userEmail">E-mail</label>
+            <input id="userEmail" name="email" type="email" placeholder="E-mail"
+                   autocomplete="email" required>
+
+            <label class="visually-hidden" for="userPhone">Телефон (необязательно)</label>
+            <input id="userPhone" name="phone" type="tel" placeholder="Телефон (необязательно)"
+                   autocomplete="tel">
+
+            <label class="consent">
+              <input type="checkbox" name="consent" required>
+              <span class="consent__text" title="Согласие на обработку персональных данных">
+                Я согласен(а) на обработку персональных данных
+              </span>
+            </label>
+
+            <button type="submit">ОТПРАВИТЬ ЗАЯВКУ</button>
+            <p class="form-message" id="formMessage" aria-live="polite"></p>
+          </form>
+        </aside>
+      </div>
+
+      <div class="hero__bottom">
+        <span class="hero__edition">КОНЦЕРТ · 2027</span>
+      </div>
+
+      <div class="hero__torn-bottom" aria-hidden="true"></div>
+    </section>
+
+    <section class="band-archive" id="about" aria-labelledby="band-archive-title">
+      <img class="band-archive__branch band-archive__branch--left" src="assets/1234.png" alt="" aria-hidden="true">
+      <img class="band-archive__branch band-archive__branch--right" src="assets/123.png" alt="" aria-hidden="true">
+
+      <div class="band-archive__heading">
+        <p class="band-archive__eyebrow">НОЧНЫЕ СНАЙПЕРЫ · ЗА КУЛИСАМИ</p>
+        <h2 id="band-archive-title">Фотоархив</h2>
+        <p class="band-archive__intro">Моменты со сцены, репетиций и фотосессий.</p>
+      </div>
+
+<div class="band-film" aria-label="Фотографии группы">
+        <div class="band-film__track">
+          <button class="band-film__item" type="button" data-image="./assets/a1.jpg" data-caption="Тот самый характер, который не нуждается в лишних словах">
+            <span class="band-film__photo"><img src="./assets/a1.jpg" alt="Ночные Снайперы вчетвером в кожаных куртках" loading="lazy"></span>
+            <span class="band-film__caption">Тот самый характер, который не нуждается в лишних словах</span></button>
+          <button class="band-film__item" type="button" data-image="./assets/a2.jpg" data-caption="Ветер, горизонт и абсолютное чувство свободы">
+            <span class="band-film__photo"><img src="./assets/a2.jpg" alt="Группа вчетвером на пляже на фоне букв НС" loading="lazy"></span>
+            <span class="band-film__caption">Ветер, горизонт и абсолютное чувство свободы</span></button>
+          <button class="band-film__item" type="button" data-image="./assets/a3.png" data-caption="Тишина перед первой нотой, от которой бегут мурашки">
+            <span class="band-film__photo"><img src="./assets/a3.png" alt="Диана Арбенина с гитарой на сцене" loading="lazy"></span>
+            <span class="band-film__caption">Тишина перед первой нотой, от которой бегут мурашки</span></button>
+          <button class="band-film__item" type="button" data-image="./assets/a4.jpg" data-caption="Кадры, в которых слышен шум волн и живой драйв">
+            <span class="band-film__photo"><img src="./assets/a4.jpg" alt="Съёмки клипа на пляже с гитарами и барабанной установкой" loading="lazy"></span>
+            <span class="band-film__caption">Кадры, в которых слышен шум волн и живой драйв</span></button>
+          <button class="band-film__item" type="button" data-image="./assets/a5.jpg" data-caption="Когда музыка звучит на полную громкость">
+            <span class="band-film__photo"><img src="./assets/a5.jpg" alt="Ночные Снайперы вчетвером на сцене" loading="lazy"></span>
+            <span class="band-film__caption">Когда музыка звучит на полную громкость</span></button>
+          <button class="band-film__item" type="button" data-image="./assets/a6.jpg" data-caption="Один ритм, одно дыхание и ничего лишнего">
+            <span class="band-film__photo"><img src="./assets/a6.jpg" alt="Выступление группы полным составом" loading="lazy"></span>
+            <span class="band-film__caption">Один ритм, одно дыхание и ничего лишнего</span></button>
+          <button class="band-film__item" type="button" data-image="./assets/a7.jpg" data-caption="Время, с которого всё когда-то началось">
+            <span class="band-film__photo"><img src="./assets/a7.jpg" alt="Архивное фото группы впятером на траве на фоне монумента" loading="lazy"></span>
+            <span class="band-film__caption">Время, с которого всё когда-то началось</span></button>
+          <button class="band-film__item" type="button" data-image="./assets/a7.png" data-caption="Сцена стирается — остаётся только живая связь с залом">
+            <span class="band-film__photo"><img src="./assets/a7.png" alt="Диана Арбенина в центре толпы на концерте" loading="lazy"></span>
+            <span class="band-film__caption">Сцена стирается — остаётся только живая связь с залом</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="countdown-section" id="countdown" aria-labelledby="countdown-title">
+      <div class="countdown-section__content">
+        <p class="countdown-section__eyebrow">ОМСК · 14 ФЕВРАЛЯ 2027 · 19:00</p>
+        <h2 class="countdown-section__title" id="countdown-title">ДО ВСТРЕЧИ ОСТАЛОСЬ</h2>
+
+        <div class="countdown" aria-label="Обратный отсчёт до концерта">
+          <div class="countdown__item">
+            <span class="countdown__number" data-countdown-days>000</span>
+            <span class="countdown__label">ДНЕЙ</span>
+          </div>
+          <div class="countdown__item">
+            <span class="countdown__number" data-countdown-hours>00</span>
+            <span class="countdown__label">ЧАСОВ</span>
+          </div>
+          <div class="countdown__item">
+            <span class="countdown__number" data-countdown-minutes>00</span>
+            <span class="countdown__label">МИНУТ</span>
+          </div>
+          <div class="countdown__item">
+            <span class="countdown__number" data-countdown-seconds>00</span>
+            <span class="countdown__label">СЕКУНД</span>
+          </div>
+        </div>
+
+        <p class="countdown-section__caption">НОЧНЫЕ СНАЙПЕРЫ · НОВОГОДНИЙ КОНЦЕРТ</p>
+        <p class="countdown-section__finished" data-countdown-finished hidden>КОНЦЕРТ УЖЕ НАЧАЛСЯ</p>
+      </div>
+    </section>
+
+<section class="about-section" id="about-info" aria-labelledby="about-info-title">
+      <!-- Декоративные веточки снизу по краям -->
+      <img src="assets/levo.png" alt="" aria-hidden="true" class="about-section__branch about-section__branch--left">
+      <img src="assets/pravo.png" alt="" aria-hidden="true" class="about-section__branch about-section__branch--right">
+
+      <div class="about-section__container">
+        <div class="about-section__text">
+          <p class="about-section__eyebrow">НОЧНЫЕ СНАЙПЕРЫ · О ГРУППЕ</p>
+          <h2 id="about-info-title">Из питерской акустики — в большой рок</h2>
+            <p class="about-section__body">
+            Всё началось в 93-м — с двух гитар и желания говорить честно.
+            Питер, акустика, первые квартирные концерты и песни, в которые невозможно было не влюбиться. Так Диана Арбенина и Светлана Сурганова создали «Ночных Снайперов».
+          </p>
+          <p class="about-section__body">
+            В 2002-м пути разошлись, но нерв группы остался прежним. Сегодня это голос, тексты и драйв Дианы Арбениной — уже больше тридцати лет без фальши, с песнями, которые давно стали саундтреком для целого поколения.
+          </p>
+        </div>
+<img
+  src="assets/led.png"
+  alt=""
+  aria-hidden="true"
+  class="about-section__divider"
+>
+        <div class="about-section__video">
+          <div class="about-section__video-frame">
+            <video
+              class="about-section__video-player"
+              data-scroll-autoplay
+              muted
+              playsinline
+              loop
+              preload="metadata"
+              aria-label="Видео о группе «Ночные Снайперы»">
+              <source src="assets/diana-arbenina-nochnyie-snayperyi-aviarezgim_126071.mp4" type="video/mp4">
+              Ваш браузер не поддерживает воспроизведение видео.
+            </video>
+          </div>
+<p class="about-section__video-note">
+  Видео с <a
+    href="https://snipers.net/clips"
+    target="_blank"
+    rel="noopener noreferrer"
+  >официального канала</a>
+</p>
+        </div>
+      </div>
+    </section>
+
+
+<section class="music-section" id="music" aria-labelledby="music-title">
+  <div class="music-section__texture" aria-hidden="true"></div>
+  <div class="garland-divider"></div>
+
+  <div class="music-section__container">
+    <div class="music-section__heading">
+      <p class="music-section__eyebrow">НОЧНЫЕ СНАЙПЕРЫ · ДИСКОГРАФИЯ</p>
+      <h2 id="music-title">Музыка</h2>
+      <p class="music-section__intro">Альбомы, с которых всё начиналось, и песни, которые остались.</p>
+    </div>
+
+    <div class="music-grid">
+      <article class="music-card">
+        <div class="music-card__cover">
+          <img src="assets/al1.jpg" alt="Обложка альбома «Рубеж»" loading="lazy">
+        </div>
+        <div class="music-card__body">
+          <h3 class="music-card__title">Рубеж</h3>
+          <p class="music-card__meta">2001</p>
+          <p class="music-card__song">31-я весна</p>
+          <button class="music-play" type="button" data-audio="assets/audio/31-ya-vesna.mp3" aria-label="Воспроизвести песню">
+            <span>▶</span>
+          </button>
+        </div>
+      </article>
+
+      <article class="music-card music-card--tilt">
+        <div class="music-card__cover">
+          <img src="assets/al2.jpg" alt="Обложка альбома «Koshika»" loading="lazy">
+        </div>
+        <div class="music-card__body">
+          <h3 class="music-card__title">Koshika</h3>
+          <p class="music-card__meta">2006</p>
+          <p class="music-card__song">Катастрофически</p>
+          <button class="music-play" type="button" data-audio="assets/audio/katastroficheski.mp3" aria-label="Воспроизвести песню">
+            <span>▶</span>
+          </button>
+        </div>
+      </article>
+
+      <article class="music-card music-card--tilt-alt">
+        <div class="music-card__cover">
+          <img src="assets/al3.jpg" alt="Обложка альбома «Армия2009»" loading="lazy">
+        </div>
+        <div class="music-card__body">
+          <h3 class="music-card__title">Армия2009</h3>
+          <p class="music-card__meta">2009</p>
+          <p class="music-card__song">Лети, моя душа</p>
+          <button class="music-play" type="button" data-audio="assets/audio/leti-moya-dusha.mp3" aria-label="Воспроизвести песню">
+            <span>▶</span>
+          </button>
+        </div>
+      </article>
+
+      <article class="music-card">
+        <div class="music-card__cover">
+          <img src="assets/al4.jpg" alt="Обложка альбома «О2»" loading="lazy">
+        </div>
+        <div class="music-card__body">
+          <h3 class="music-card__title">О2</h3>
+          <p class="music-card__meta">2020</p>
+          <p class="music-card__song">Секунду назад</p>
+          <button class="music-play" type="button" data-audio="assets/audio/sekundu-nazad.mp3" aria-label="Воспроизвести песню">
+            <span>▶</span>
+          </button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+    <section class="concert-section" id="concert" aria-labelledby="concert-title">
+      <div class="concert-section__texture" aria-hidden="true"></div>
+      <div class="concert-section__torn-top" aria-hidden="true"></div>
+
+      <canvas class="concert-snow" id="concertSnow" aria-hidden="true"></canvas>
+
+      <img class="concert-tree" src="assets/iolka3.png" alt="" aria-hidden="true">
+
+      <div class="concert-ornament" aria-hidden="true">
+        <span class="concert-ornament__tape"></span>
+        <img class="concert-ornament__ball" src="assets/igr.png" alt="">
+      </div>
+
+      <div class="concert-venue" aria-hidden="true">
+        <img src="assets/zdan.png" alt="">
+      </div>
+
+      <div class="concert-section__container">
+        <div class="concert-info">
+          <div class="concert-title-paper">
+            <h2 id="concert-title">КОНЦЕРТ В ОМСКЕ</h2>
+          </div>
+
+          <ul class="concert-details">
+            <li>
+              <svg class="concert-details__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+                <path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"></path>
+              </svg>
+              <span>14 февраля 2027</span>
+            </li>
+            <li>
+              <svg class="concert-details__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"></circle>
+                <polyline points="12 7 12 12 15 14"></polyline>
+              </svg>
+              <span>19:00</span>
+            </li>
+            <li>
+              <svg class="concert-details__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>СКК им. В. Блинова</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="band-photo-dialog" aria-label="Просмотр фотографии">
+      <button class="band-photo-dialog__close" type="button" aria-label="Закрыть фотографию">×</button>
+      <img class="band-photo-dialog__image" src="" alt="">
+      <p class="band-photo-dialog__caption"></p>
+    </dialog>
+    <section class="tour-section" id="tour" aria-labelledby="tour-title">
+      <div class="tour-section__texture" aria-hidden="true"></div>
+      
+      <!-- Дед Мороз слева внизу, Снегурочка справа внизу -->
+      <img class="tour-character tour-character--sneg" src="assets/sneg2.png" alt="" aria-hidden="true">
+      <img class="tour-character tour-character--ded" src="assets/ded2.png" alt="" aria-hidden="true">
+      
+      <div class="tour-section__container">
+        <div class="tour-section__heading">
+          <p class="tour-section__eyebrow">НОЧНЫЕ СНАЙПЕРЫ · ТУР</p>
+          <h2 id="tour-title">Ближайшие концерты</h2>
+        </div>
+
+        <div class="tour-grid">
+          <!-- Карточка 1: Москва -->
+          <article class="tour-note">
+            <div class="tour-note__content">
+              <div class="tour-note__when">
+                <span class="tour-note__date">23 декабря</span>
+                <span class="tour-note__time">20:00</span>
+              </div>
+              <h3 class="tour-note__city">МОСКВА</h3>
+              <p class="tour-note__venue">Баунс</p>
+            </div>
+          </article>
+
+          <!-- Карточка 2: Барнаул -->
+          <article class="tour-note">
+            <div class="tour-note__content">
+              <div class="tour-note__when">
+                <span class="tour-note__date">16 февраля</span>
+                <span class="tour-note__time">19:00</span>
+              </div>
+              <h3 class="tour-note__city">БАРНАУЛ</h3>
+              <p class="tour-note__venue">СК Титов-Арена</p>
+            </div>
+          </article>
+
+          <!-- Карточка 3: Томск -->
+          <article class="tour-note">
+            <div class="tour-note__content">
+              <div class="tour-note__when">
+                <span class="tour-note__date">18 февраля</span>
+                <span class="tour-note__time">19:00</span>
+              </div>
+              <h3 class="tour-note__city">ТОМСК</h3>
+              <p class="tour-note__venue">Дворец Зрелищ и Спорта</p>
+            </div>
+          </article>
+
+          <!-- Карточка 4: Новосибирск -->
+          <article class="tour-note">
+            <div class="tour-note__content">
+              <div class="tour-note__when">
+                <span class="tour-note__date">19 февраля</span>
+                <span class="tour-note__time">19:00</span>
+              </div>
+              <h3 class="tour-note__city">НОВОСИБИРСК</h3>
+              <p class="tour-note__venue">Локомотив-Арена</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+<footer class="site-footer" id="footer">
+  <!-- Декоративные подарки по нижним краям -->
+  <img src="assets/1.png" alt="" aria-hidden="true" class="site-footer__gift site-footer__gift--left">
+  <img src="assets/2.png" alt="" aria-hidden="true" class="site-footer__gift site-footer__gift--right">
+
+  <div class="site-footer__container">
+    <div class="site-footer__brand">
+      <span class="site-footer__title">#НОЧНЫЕ СНАЙПЕРЫ</span>
+<p class="site-footer__note">
+  <a href="https://snipers.net/" target="_blank" rel="noopener noreferrer">
+    Официальные источники и соцсети
+  </a>
+</p>
+    </div>
+    <nav class="site-footer__links" aria-label="Официальные ссылки">
+      <a href="https://vk.ru/thenightsnipers" target="_blank" rel="noopener noreferrer">ВКонтакте</a>
+      <a href="https://t.me/darbenina" target="_blank" rel="noopener noreferrer">Telegram</a>
+      <a href="https://www.youtube.com/@DianaArbenina/channels" target="_blank" rel="noopener noreferrer">YouTube</a>
+    </nav>
+    <p class="site-footer__copy">© Ночные Снайперы · Фан-страница концерта <span class="site-footer__separator">·</span> <a class="site-footer__policy" href="#" aria-label="Политика конфиденциальности">Политика конфиденциальности</a></p>
+  </div>
+</footer>
+
+
+  </main>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Вернуться наверх" title="Наверх">
+    <span aria-hidden="true">↑</span>
+  </button>
+
+  <dialog class="thanks-dialog" id="thanksDialog" aria-labelledby="thanks-title">
+    <button class="thanks-dialog__close" type="button" aria-label="Закрыть">×</button>
+    <h2 id="thanks-title">Спасибо!</h2>
+    <p>Мы получили вашу заявку и вышлем информацию о концерте.</p>
+    <p>Официальный сайт группы:</p>
+    <a class="thanks-dialog__link" href="https://snipers.net/" target="_blank" rel="noopener noreferrer">nightsnipers.ru</a>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
