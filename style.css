@@ -263,7 +263,7 @@ input {
 .headline-paper {
   width: 100%;
   padding: 27px 34px 30px;
-  background: url("assets/12.png") center / 100% 100% no-repeat;
+  background: url("assets/12.webp") center / 100% 100% no-repeat;
   transform: rotate(-5deg);
   filter: drop-shadow(4px 7px 4px rgba(0,0,0,.42));
 }
@@ -1281,7 +1281,7 @@ input {
   display: inline-block;
   padding: 18px 42px 20px;
   margin-bottom: clamp(1.8rem, 3.5vw, 2.6rem);
-  background: url("assets/12.png") center / 100% 100%  no-repeat;
+  background: url("assets/12.webp") center / 100% 100%  no-repeat;
   transform: rotate(-2deg);
   filter: drop-shadow(5px 8px 6px rgba(0, 0, 0, .55));
 }
@@ -1752,7 +1752,7 @@ input {
   pointer-events: none;
 
   /* Возвращаем ваше фото */
-  background-image: url('assets/garland.png');
+  background-image: url('assets/garland.webp');
   background-repeat: repeat-x;
   background-position: top center;
   background-size: auto 60px; /* Уменьшили с 90px до 60px, чтобы нить была аккуратнее */
@@ -1803,11 +1803,11 @@ input {
   align-items: start;
 }
 
-/* Карточка-заметка (ваш файл zami.png) */
+/* Карточка-заметка (ваш файл zami.webp) */
 .tour-note {
   position: relative;
   min-height: 310px; /* Пропорция под ваш вертикальный листок */
-  background-image: url('assets/zami.png');
+  background-image: url('assets/zami.webp');
   background-size: 100% 100%; /* Растягиваем листок точно по размеру карточки */
   background-repeat: no-repeat;
   
@@ -2580,7 +2580,7 @@ input {
   inset: -15% 0;
   z-index: -2;
   content: "";
-  background-image: url("assets/ng.png");
+  background-image: url("assets/ng.webp");
 background-position: center top;
   background-size: cover;
   will-change: transform;
