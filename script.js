@@ -332,9 +332,19 @@
     // Кнопка плавного возврата в начало страницы.
     const backToTop = document.querySelector("#backToTop");
     const privacyLink = document.querySelector(".site-footer__policy");
+    const privacyDialog = document.querySelector("#privacyDialog");
 
-    if (privacyLink) {
-      privacyLink.addEventListener("click", (event) => event.preventDefault());
+    if (privacyLink && privacyDialog) {
+      privacyLink.addEventListener("click", (event) => {
+        event.preventDefault();
+        privacyDialog.showModal();
+      });
+
+      const privacyClose = privacyDialog.querySelector(".privacy-dialog__close");
+      privacyClose?.addEventListener("click", () => privacyDialog.close());
+      privacyDialog.addEventListener("click", (event) => {
+        if (event.target === privacyDialog) privacyDialog.close();
+      });
     }
 
     if (backToTop) {
@@ -553,4 +563,3 @@ if (countdownSection) {
     });
   });
 })();
-

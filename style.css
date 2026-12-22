@@ -2996,3 +2996,116 @@ opacity: 0.9;
   visibility: visible;
   transform: translateZ(0);
 }
+
+
+/* =========================================
+   ДИАЛОГ ПОЛИТИКИ КОНФИДЕНЦИАЛЬНОСТИ
+   ========================================= */
+.privacy-dialog {
+  position: fixed;
+  inset: 0;
+  width: min(560px, calc(100% - 1.5rem));
+  max-width: none;
+  max-height: min(90dvh, 90vh);
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid rgba(238, 233, 223, 0.25);
+  background: #141414;
+  color: var(--archive-paper);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7);
+  text-align: left;
+}
+
+.privacy-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.privacy-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.82);
+  backdrop-filter: blur(4px);
+}
+
+.privacy-dialog h2 {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 1.25rem 2.75rem 0.85rem 1.25rem;
+  font-family: "Oswald", Impact, sans-serif;
+  font-size: clamp(1.15rem, 4.5vw, 1.5rem);
+  text-transform: uppercase;
+  color: #fff;
+  text-align: center;
+  line-height: 1.15;
+}
+
+.privacy-dialog__body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 0 1.25rem 1.25rem;
+  overscroll-behavior: contain;
+}
+
+.privacy-dialog__body p {
+  margin: 0 0 0.85rem;
+  font: 400 0.95rem/1.5 Arial, sans-serif;
+  color: rgba(238, 233, 223, 0.88);
+}
+
+.privacy-dialog__body p:last-child {
+  margin-bottom: 0;
+}
+
+.privacy-dialog__body strong {
+  color: #fff;
+  font-weight: 700;
+}
+
+.privacy-dialog__body a {
+  color: var(--red, #c52d35);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.privacy-dialog__body a:hover {
+  color: #e04a52;
+}
+
+.privacy-dialog__close {
+  position: absolute;
+  top: 0.45rem;
+  right: 0.45rem;
+  z-index: 2;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 1.5rem;
+  cursor: pointer;
+  line-height: 1;
+}
+
+@media (max-width: 600px) {
+  .privacy-dialog {
+    width: calc(100% - 1rem);
+    max-height: min(88dvh, 88vh);
+    margin: auto;
+  }
+
+  .privacy-dialog h2 {
+    padding: 1.1rem 2.5rem 0.7rem 1rem;
+    font-size: 1.2rem;
+  }
+
+  .privacy-dialog__body {
+    padding: 0 1rem 1.15rem;
+  }
+
+  .privacy-dialog__body p {
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
+}
